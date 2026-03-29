@@ -104,7 +104,7 @@ const App = () => {
 
   if (!user) {
     return (
-      <div className="auth-wrapper" style={{height: '100vh', width: '100vw', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>
+      <div className="auth-wrapper" style={{minHeight: '100vh', width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '1rem', boxSizing: 'border-box'}}>
         <div className="auth-container animate-fade-in">
           <div className="logo" style={{justifyContent: 'center', marginBottom: '1rem'}}>
             <FlaskConical size={40} />
@@ -185,7 +185,7 @@ const App = () => {
               <p>Clinical study guides and research papers for {currentModule?.name}.</p>
             </div>
             {activeModule === 'pharmacology' && (
-              <div style={{position: 'relative', minWidth: '320px'}}>
+              <div style={{position: 'relative', width: '100%', maxWidth: '400px'}}>
                 <Search size={18} style={{position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)'}} />
                 <input 
                   type="text" 

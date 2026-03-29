@@ -13,6 +13,20 @@
   right: 20px;
 }
 
+@media (max-width: 768px) {
+  .dashboard-panda {
+    transform: scale(0.4);
+    top: -45px;
+    right: 0px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-panda {
+    display: none; /* Hide illustrative panda on very small screens to save space */
+  }
+}
+
 .panda {
   position: relative;
   width: 150px;
