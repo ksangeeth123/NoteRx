@@ -104,11 +104,11 @@ const App = () => {
 
   if (!user) {
     return (
-      <div className="auth-wrapper" style={{minHeight: '100vh', width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '1rem', boxSizing: 'border-box'}}>
+      <div className="auth-wrapper">
         <div className="auth-container animate-fade-in">
-          <div className="logo" style={{justifyContent: 'center', marginBottom: '1rem'}}>
-            <FlaskConical size={40} />
-            <span style={{fontSize: '2rem'}}>NoteRx</span>
+          <div className="logo logo-auth">
+            <FlaskConical className="logo-icon" />
+            <span>NoteRx</span>
           </div>
           <Panda />
           <h2 style={{textAlign: 'center', marginBottom: '0.75rem', color: 'var(--text)'}}>Welcome, Scholar!</h2>

@@ -32,6 +32,52 @@ body.auth-page {
   align-items: center;
   justify-content: center;
   padding: 1rem;
+  overflow-y: auto; /* Ensure vertical scrolling is possible */
+}
+
+.auth-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.logo-auth {
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.logo-auth span {
+  font-size: 2.25rem;
+  font-weight: 800;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+}
+
+@media (max-width: 480px) {
+  .logo-auth {
+    margin-bottom: 1rem;
+  }
+  .logo-auth span {
+    font-size: 1.75rem;
+  }
+  .logo-icon {
+    width: 32px;
+    height: 32px;
+  }
+  .auth-container h2 {
+    font-size: 1.25rem;
+  }
+  .auth-container p {
+    font-size: 0.9rem;
+    margin-bottom: 1rem !important;
+  }
 }
 
 #root {

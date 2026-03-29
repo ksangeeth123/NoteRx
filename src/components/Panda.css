@@ -34,6 +34,37 @@
   animation: walk-body 1s infinite ease-in-out;
 }
 
+@media (max-width: 480px) {
+  .panda {
+    width: 100px;
+    height: 100px;
+  }
+  .face {
+    width: 85px;
+    height: 75px;
+    left: 7.5px;
+  }
+  .body {
+    width: 75px;
+    height: 60px;
+    top: 60px;
+    left: 12.5px;
+  }
+  .ear {
+    width: 25px;
+    height: 25px;
+  }
+  .eye-patch {
+    width: 25px;
+    height: 35px;
+  }
+  .paw {
+    width: 25px;
+    height: 25px;
+    top: 80px;
+  }
+}
+
 .ear {
   position: absolute;
   width: 40px;
